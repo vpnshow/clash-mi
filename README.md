@@ -6,14 +6,17 @@
 
 **Clash Mi** 是一款基于 **Mihomo（Clash Meta）核心** 的代理客户端，界面简洁、操作直观，非常适合新手快速导入机场订阅并使用规则分流或全局代理。
 
-| 核对项 | 说明 |
-| --- | --- |
-| 平台 | 本文讲 iOS/Android 手机端；按官方下载页选择系统 |
-| 版本范围 | 截图为既有界面示例；本次未逐版本安装实测，菜单以当前发行版为准 |
-| 导入格式 | Clash/Mihomo YAML 配置或兼容订阅；不是任意网页地址 |
-| 权限 | 首次连接允许系统添加 VPN 配置；不要同时运行冲突的 VPN |
+<a name="clash-mi-get-subscription-url"></a>
 
-先导入配置并启用，再选择策略组节点、打开连接。平台下载与界面说明见 [Clash Mi 官网](https://clashmi.app/)，iOS 安装入口以官网指向的 App Store 为准。
+## 获取订阅地址
+
+登录机场用户中心，复制 **Clash/Mihomo 格式的订阅地址**。已安装 Clash Mi 时，可[新增配置并从剪贴板导入](#clash-mi-add-profile)。
+
+复制地址前可关闭浏览器自动翻译，避免链接被改写。
+
+✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+
+按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
 
 <a name="clash-mi-download"></a>
 
@@ -23,22 +26,20 @@
 
 基于 Mihomo 核心的轻量代理客户端，支持订阅导入、规则分流与隧道代理
 
+| 核对项 | 说明 |
+| --- | --- |
+| 平台 | 本文讲 iOS/Android 手机端；按官方下载页选择系统 |
+| 版本范围 | 截图为既有界面示例；本次未逐版本安装实测，菜单以当前发行版为准 |
+| 导入格式 | Clash/Mihomo YAML 配置或兼容订阅；不是任意网页地址 |
+| 权限 | 首次连接允许系统添加 VPN 配置；不要同时运行冲突的 VPN |
+
+先导入配置并启用，再选择策略组节点、打开连接。平台下载与界面说明见 [Clash Mi 官网](https://clashmi.app/)，iOS 安装入口以官网指向的 App Store 为准。
+
 > 建议优先下载 **最新正式版（Release）**
 
 <a name="clash-mi-subscription-setup"></a>
 
 ## Clash Mi 添加订阅教程
-
-<a name="clash-mi-get-subscription-url"></a>
-
-### 获取订阅地址
-
-✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
-
-按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
-
-登录机场官网后台，复制 **订阅链接**。\
-⚠️ 建议**关闭浏览器自动翻译功能**，避免订阅链接被错误处理。
 
 <a name="clash-mi-add-profile"></a>
 
